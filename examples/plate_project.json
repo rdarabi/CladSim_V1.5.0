@@ -1,0 +1,355 @@
+{
+  "gcode_file": "example_clad_316L.nc",
+  "substrate": {
+    "type": "box",
+    "x0_mm": 0.0,
+    "y0_mm": 0.0,
+    "Lx_mm": 60.0,
+    "Ly_mm": 30.0,
+    "Lz_mm": 8.0,
+    "stl_file": "",
+    "stl_scale_to_mm": 1.0
+  },
+  "process": {
+    "power_mode": "fixed",
+    "power_W": 900.0,
+    "s_to_W": 1.0,
+    "absorptivity": 0.45,
+    "beam_radius_mm": 1.0,
+    "bead_width_mm": 2.2,
+    "layer_height_mm": 0.0,
+    "goldak_depth_mm": 1.0,
+    "goldak_front_mm": 1.0,
+    "goldak_rear_mm": 2.0,
+    "goldak_ff": 0.6,
+    "laser_rule": "auto",
+    "on_codes": "M3,M4",
+    "off_codes": "M5",
+    "feed_override": 1.0,
+    "rapid_feed_mm_s": 100.0,
+    "default_feed_mm_s": 10.0,
+    "z_offset_mm": 0.0
+  },
+  "environment": {
+    "T_ambient_C": 25.0,
+    "T_preheat_C": 25.0,
+    "T_powder_C": 25.0,
+    "T_table_C": 25.0,
+    "h_conv": 20.0,
+    "h_bottom": 150.0
+  },
+  "material": {
+    "name": "AISI 316L",
+    "family": "steel",
+    "rho": 7950.0,
+    "T_solidus_C": 1385.0,
+    "T_liquidus_C": 1450.0,
+    "latent_heat": 270000.0,
+    "melt_k_factor": 2.0,
+    "emissivity": 0.45,
+    "T_anneal_C": 1225.0,
+    "nu": 0.3,
+    "k": [
+      [
+        20,
+        14.0
+      ],
+      [
+        300,
+        17.5
+      ],
+      [
+        600,
+        21.5
+      ],
+      [
+        900,
+        25.5
+      ],
+      [
+        1200,
+        29.5
+      ],
+      [
+        1450,
+        33.0
+      ],
+      [
+        2500,
+        33.0
+      ]
+    ],
+    "cp": [
+      [
+        20,
+        500
+      ],
+      [
+        300,
+        540
+      ],
+      [
+        600,
+        580
+      ],
+      [
+        900,
+        620
+      ],
+      [
+        1200,
+        660
+      ],
+      [
+        1450,
+        720
+      ],
+      [
+        2500,
+        790
+      ]
+    ],
+    "E_GPa": [
+      [
+        20,
+        195
+      ],
+      [
+        200,
+        186
+      ],
+      [
+        400,
+        172
+      ],
+      [
+        600,
+        157
+      ],
+      [
+        800,
+        140
+      ],
+      [
+        1000,
+        115
+      ],
+      [
+        1200,
+        60
+      ],
+      [
+        1350,
+        10
+      ],
+      [
+        1450,
+        2
+      ]
+    ],
+    "sy_MPa": [
+      [
+        20,
+        300
+      ],
+      [
+        200,
+        230
+      ],
+      [
+        400,
+        200
+      ],
+      [
+        600,
+        175
+      ],
+      [
+        800,
+        130
+      ],
+      [
+        1000,
+        65
+      ],
+      [
+        1200,
+        20
+      ],
+      [
+        1350,
+        5
+      ]
+    ],
+    "H_MPa": [
+      [
+        20,
+        2000
+      ],
+      [
+        600,
+        1200
+      ],
+      [
+        1000,
+        400
+      ],
+      [
+        1350,
+        20
+      ]
+    ],
+    "alpha_1e6": [
+      [
+        20,
+        15.5
+      ],
+      [
+        200,
+        16.5
+      ],
+      [
+        400,
+        17.5
+      ],
+      [
+        600,
+        18.2
+      ],
+      [
+        800,
+        18.8
+      ],
+      [
+        1000,
+        19.5
+      ],
+      [
+        1200,
+        20.0
+      ],
+      [
+        1450,
+        20.5
+      ]
+    ]
+  },
+  "substrate_material_name": "same as clad",
+  "substrate_material": {},
+  "numerics": {
+    "dx_mm": 0.5,
+    "mech_coarsen": 2,
+    "mech_interval_s": 0.0,
+    "cool_to_C": 40.0,
+    "max_cool_time_s": 3600.0,
+    "snapshot_interval_s": 0.0,
+    "dt_safety": 0.9,
+    "enable_mechanics": true,
+    "clamp": "bottom_fixed",
+    "release_clamps": true,
+    "probes_mm": []
+  },
+  "output": {
+    "folder": "results_plate",
+    "write_vtk": true,
+    "vtk_series": true
+  },
+  "microstructure": {
+    "powder": {
+      "C": 0.02,
+      "Si": 0.6,
+      "Mn": 1.5,
+      "Cr": 17.0,
+      "Ni": 12.0,
+      "Mo": 2.5,
+      "N": 0.08,
+      "Cu": 0.0,
+      "Nb": 0.0,
+      "Fe": 66.3,
+      "Ti": 0.0,
+      "Al": 0.0
+    },
+    "substrate": {
+      "C": 0.02,
+      "Si": 0.5,
+      "Mn": 1.4,
+      "Cr": 16.8,
+      "Ni": 10.2,
+      "Mo": 2.05,
+      "N": 0.05,
+      "Cu": 0.3,
+      "Nb": 0.0,
+      "Fe": 68.7,
+      "Ti": 0.0,
+      "Al": 0.0
+    },
+    "dilution_override": -1.0,
+    "spacing_A_um": 80.0,
+    "spacing_n": 0.33,
+    "D_liquid_m2_s": 3e-09,
+    "cellular_dendritic_factor": 0.002,
+    "cet_a": 1250000.0,
+    "cet_n": 3.4,
+    "cet_N0_m3": 1000000000000.0,
+    "k_Nb": 0.48,
+    "C_eutectic_Nb": 19.1,
+    "laves_fraction_of_eutectic": 0.5,
+    "D_s_Nb_m2_s": 1e-13,
+    "fe_limit_pct": 5.0
+  },
+  "cracking": {
+    "btr_low_C": 1285.0,
+    "btr_high_C": 1435.0,
+    "ddc_low_C": 600.0,
+    "ddc_high_C": 1050.0,
+    "liq_range_C": 80.0,
+    "crit_hot_A_pct": 1.0,
+    "crit_hot_AF_pct": 1.5,
+    "crit_hot_FA_pct": 3.0,
+    "crit_hot_F_pct": 2.0,
+    "crit_ddc_pct": 10.0,
+    "crit_liq_pct": 1.0,
+    "uts_MPa": 560.0,
+    "mode_override": "",
+    "crit_hot_Ni_pct": 0.5
+  },
+  "phases": {
+    "substrate_initial_second_phase_pct": 0.5,
+    "sensitization_X": 0.05,
+    "pwht_enabled": false,
+    "pwht_T_C": 850.0,
+    "pwht_time_h": 2.0,
+    "kinetics_T_min_C": 450.0,
+    "carbon_solubility_wtpct": 0.005,
+    "matrix": "austenite",
+    "second_phase": "delta-ferrite",
+    "dissolution_t50_s": 30.0,
+    "dissolution_Tref_C": 1250.0,
+    "dissolution_Q_kJmol": 250.0,
+    "dissolution_Tmin_C": 1000.0,
+    "precipitates": [
+      {
+        "name": "sigma",
+        "nose_C": 850,
+        "t01_s": 600,
+        "width_C": 100,
+        "solvus_C": 1000,
+        "n": 1.0,
+        "basis": "second_phase",
+        "amount": 0.5,
+        "sensitizing": false
+      },
+      {
+        "name": "M23C6",
+        "nose_C": 800,
+        "t01_s": 1800,
+        "width_C": 120,
+        "solvus_C": 950,
+        "n": 1.0,
+        "basis": "carbon",
+        "amount": 1.0,
+        "sensitizing": true
+      }
+    ]
+  }
+}

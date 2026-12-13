@@ -1,0 +1,394 @@
+{
+  "gcode_file": "example_clad_316L.nc",
+  "substrate": {
+    "type": "box",
+    "x0_mm": 0.0,
+    "y0_mm": 0.0,
+    "Lx_mm": 60.0,
+    "Ly_mm": 30.0,
+    "Lz_mm": 8.0,
+    "stl_file": "",
+    "stl_scale_to_mm": 1.0
+  },
+  "process": {
+    "power_mode": "fixed",
+    "power_W": 900.0,
+    "s_to_W": 1.0,
+    "absorptivity": 0.45,
+    "beam_radius_mm": 1.0,
+    "bead_width_mm": 2.2,
+    "layer_height_mm": 0.0,
+    "goldak_depth_mm": 1.0,
+    "goldak_front_mm": 1.0,
+    "goldak_rear_mm": 2.0,
+    "goldak_ff": 0.6,
+    "laser_rule": "auto",
+    "on_codes": "M3,M4",
+    "off_codes": "M5",
+    "feed_override": 1.0,
+    "rapid_feed_mm_s": 100.0,
+    "default_feed_mm_s": 10.0,
+    "z_offset_mm": 0.0
+  },
+  "environment": {
+    "T_ambient_C": 25.0,
+    "T_preheat_C": 25.0,
+    "T_powder_C": 25.0,
+    "T_table_C": 25.0,
+    "h_conv": 20.0,
+    "h_bottom": 150.0
+  },
+  "material": {
+    "name": "Inconel 718",
+    "family": "nickel",
+    "rho": 8190.0,
+    "T_solidus_C": 1260.0,
+    "T_liquidus_C": 1336.0,
+    "latent_heat": 227000.0,
+    "melt_k_factor": 2.0,
+    "emissivity": 0.4,
+    "T_anneal_C": 1050.0,
+    "nu": 0.29,
+    "k": [
+      [
+        20,
+        11.4
+      ],
+      [
+        200,
+        13.4
+      ],
+      [
+        400,
+        16.0
+      ],
+      [
+        600,
+        18.7
+      ],
+      [
+        800,
+        21.5
+      ],
+      [
+        1000,
+        24.5
+      ],
+      [
+        1260,
+        28.0
+      ],
+      [
+        1336,
+        29.6
+      ],
+      [
+        2500,
+        29.6
+      ]
+    ],
+    "cp": [
+      [
+        20,
+        435
+      ],
+      [
+        200,
+        460
+      ],
+      [
+        400,
+        490
+      ],
+      [
+        600,
+        530
+      ],
+      [
+        800,
+        570
+      ],
+      [
+        1000,
+        610
+      ],
+      [
+        1260,
+        650
+      ],
+      [
+        1336,
+        720
+      ],
+      [
+        2500,
+        720
+      ]
+    ],
+    "E_GPa": [
+      [
+        20,
+        200
+      ],
+      [
+        200,
+        190
+      ],
+      [
+        400,
+        180
+      ],
+      [
+        600,
+        167
+      ],
+      [
+        800,
+        152
+      ],
+      [
+        900,
+        140
+      ],
+      [
+        1000,
+        120
+      ],
+      [
+        1150,
+        60
+      ],
+      [
+        1260,
+        10
+      ],
+      [
+        1336,
+        2
+      ]
+    ],
+    "sy_MPa": [
+      [
+        20,
+        600
+      ],
+      [
+        400,
+        550
+      ],
+      [
+        600,
+        520
+      ],
+      [
+        700,
+        480
+      ],
+      [
+        800,
+        350
+      ],
+      [
+        900,
+        180
+      ],
+      [
+        1000,
+        80
+      ],
+      [
+        1100,
+        30
+      ],
+      [
+        1250,
+        5
+      ]
+    ],
+    "H_MPa": [
+      [
+        20,
+        1500
+      ],
+      [
+        600,
+        1300
+      ],
+      [
+        900,
+        500
+      ],
+      [
+        1100,
+        50
+      ],
+      [
+        1250,
+        5
+      ]
+    ],
+    "alpha_1e6": [
+      [
+        20,
+        12.8
+      ],
+      [
+        200,
+        13.4
+      ],
+      [
+        400,
+        14.0
+      ],
+      [
+        600,
+        14.8
+      ],
+      [
+        800,
+        16.0
+      ],
+      [
+        1000,
+        17.0
+      ],
+      [
+        1200,
+        18.0
+      ],
+      [
+        1336,
+        18.5
+      ]
+    ]
+  },
+  "substrate_material_name": "same as clad",
+  "substrate_material": {},
+  "numerics": {
+    "dx_mm": 0.5,
+    "mech_coarsen": 2,
+    "mech_interval_s": 0.0,
+    "cool_to_C": 40.0,
+    "max_cool_time_s": 3600.0,
+    "snapshot_interval_s": 0.0,
+    "dt_safety": 0.9,
+    "enable_mechanics": true,
+    "clamp": "bottom_fixed",
+    "release_clamps": true,
+    "probes_mm": []
+  },
+  "output": {
+    "folder": "results_in718",
+    "write_vtk": true,
+    "vtk_series": true
+  },
+  "microstructure": {
+    "powder": {
+      "C": 0.04,
+      "Si": 0.1,
+      "Mn": 0.1,
+      "Cr": 19.0,
+      "Ni": 52.5,
+      "Mo": 3.05,
+      "N": 0.01,
+      "Cu": 0.0,
+      "Nb": 5.1,
+      "Fe": 18.6,
+      "Ti": 0.95,
+      "Al": 0.5
+    },
+    "substrate": {
+      "C": 0.04,
+      "Si": 0.1,
+      "Mn": 0.1,
+      "Cr": 19.0,
+      "Ni": 52.5,
+      "Mo": 3.05,
+      "N": 0.01,
+      "Cu": 0.0,
+      "Nb": 5.1,
+      "Fe": 18.6,
+      "Ti": 0.95,
+      "Al": 0.5
+    },
+    "dilution_override": -1.0,
+    "spacing_A_um": 97.0,
+    "spacing_n": 0.36,
+    "D_liquid_m2_s": 3e-09,
+    "cellular_dendritic_factor": 0.002,
+    "cet_a": 1250000.0,
+    "cet_n": 3.4,
+    "cet_N0_m3": 1000000000000.0,
+    "k_Nb": 0.48,
+    "C_eutectic_Nb": 19.1,
+    "laves_fraction_of_eutectic": 0.5,
+    "D_s_Nb_m2_s": 1e-13,
+    "fe_limit_pct": -1.0
+  },
+  "cracking": {
+    "btr_low_C": 1150.0,
+    "btr_high_C": 1320.0,
+    "ddc_low_C": 650.0,
+    "ddc_high_C": 1000.0,
+    "liq_range_C": 150.0,
+    "crit_hot_A_pct": 1.0,
+    "crit_hot_AF_pct": 1.5,
+    "crit_hot_FA_pct": 3.0,
+    "crit_hot_F_pct": 2.0,
+    "crit_ddc_pct": 8.0,
+    "crit_liq_pct": 0.4,
+    "uts_MPa": 950.0,
+    "mode_override": "",
+    "crit_hot_Ni_pct": 0.4
+  },
+  "phases": {
+    "substrate_initial_second_phase_pct": 0.0,
+    "sensitization_X": 0.05,
+    "pwht_enabled": false,
+    "pwht_T_C": 720.0,
+    "pwht_time_h": 8.0,
+    "kinetics_T_min_C": 450.0,
+    "carbon_solubility_wtpct": 0.005,
+    "matrix": "gamma",
+    "second_phase": "Laves",
+    "dissolution_t50_s": 900.0,
+    "dissolution_Tref_C": 1100.0,
+    "dissolution_Q_kJmol": 280.0,
+    "dissolution_Tmin_C": 1000.0,
+    "precipitates": [
+      {
+        "name": "gamma2prime",
+        "nose_C": 760,
+        "t01_s": 600,
+        "width_C": 90,
+        "solvus_C": 920,
+        "n": 1.5,
+        "basis": "fixed",
+        "amount": 16.0,
+        "sensitizing": false
+      },
+      {
+        "name": "gamma_prime",
+        "nose_C": 800,
+        "t01_s": 1800,
+        "width_C": 100,
+        "solvus_C": 950,
+        "n": 1.5,
+        "basis": "fixed",
+        "amount": 4.0,
+        "sensitizing": false
+      },
+      {
+        "name": "delta_Ni3Nb",
+        "nose_C": 900,
+        "t01_s": 3600,
+        "width_C": 70,
+        "solvus_C": 1010,
+        "n": 1.0,
+        "basis": "fixed",
+        "amount": 8.0,
+        "sensitizing": false
+      }
+    ]
+  }
+}
